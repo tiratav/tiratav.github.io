@@ -7,7 +7,7 @@
   <link rel="stylesheet" href="../style.css">
   <link rel="stylesheet" href="../assets/images/squish/project.css">
 </head>
-<body>
+<body class="squish-project">
   <header>
     <a class="name" href="../index.html">Tirata Vittayaareekul</a>
     <nav aria-label="Main navigation">
@@ -28,9 +28,11 @@
         <div><span>Tools</span>Machine Knitting, Arduino, p5.js</div>
       </div>
     </div>
+    <!-- Looping hero video; cover.jpg is the fallback poster. -->
     <div class="sq-hero">
-      <img src="../assets/images/squish/cover.jpg" alt="Soft textile controller held in a hand">
-      <img src="../assets/images/squish/demo.jpg" alt="Controller connected to the Squish game on a laptop">
+      <video autoplay muted loop playsinline controls preload="metadata" poster="../assets/images/squish/cover.jpg" aria-label="Squish controller demonstration">
+        <source src="../assets/images/squish/hero.mp4" type="video/mp4">
+      </video>
     </div>
     <section class="section">
       <div class="reading">
@@ -63,8 +65,7 @@
       <h3>Fabrication Process</h3>
       <figure><img src="../assets/images/squish/fabrication.webp" alt="Machine knit, sew sensors, fill and inflate balloon, assemble controller"></figure>
       <div class="reading"><p>The stretch sensor is machine-knitted with conductive and elastic yarn. Both textile sensors are sewn into the shell before the filled balloon is inserted and secured with a drawstring.</p></div>
-      <!-- Add sensor.gif here when ready. -->
-      <!-- <figure><img src="../assets/images/squish/sensor.gif" alt="Close-up of the knitted sensor deforming during squeezing"><figcaption>Knitted stretch sensor in motion.</figcaption></figure> -->
+        <figure class="sq-sensor"><img src="../assets/images/squish/sensor.gif" alt="Close-up of the knitted sensor deforming during squeezing"><figcaption>Knitted stretch sensor in motion.</figcaption></figure>
     </section>
     <!-- 03 INTERACTION -->
     <section class="section">
