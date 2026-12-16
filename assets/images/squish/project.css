@@ -1,0 +1,24 @@
+/* Squish project only; the homepage styles remain unchanged. */
+.sq-page { max-width: 1120px; margin: 0 auto; padding: 24px 5vw 80px; }
+.sq-page .section { margin: 64px 0; }
+.sq-page .reading { max-width: 760px; margin: 0 auto 24px; }
+.sq-page figure { margin: 0; min-width: 0; }
+.sq-page figure img { display: block; width: 100%; height: auto; border-radius: 6px; }
+.sq-page figcaption { margin-top: 9px; font-size: 13px; color: #796b86; }
+.sq-hero, .sq-pair { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 18px; }
+.sq-hero img { width: 100%; height: clamp(220px,42vw,510px); object-fit: cover; border-radius: 6px; }
+.sq-pair { align-items: start; margin: 24px 0; }
+.sq-page h3 { margin: 24px 0 12px; }
+.sq-flow { display: flex; align-items: center; justify-content: center; gap: 14px; flex-wrap: wrap; padding: 26px 12px; background: #F5F1FA; border-radius: 6px; }
+.sq-flow div { background: #e2d6ee; padding: 14px 18px; border-radius: 6px; }
+.sq-flow span { color: #79618e; }
+.sq-notes { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.sq-notes div { background: #F5F1FA; padding: 18px; border-radius: 6px; }
+.sq-notes h3 { margin-top: 0; }
+.sq-page video { width: 100%; border-radius: 6px; }
+.sq-bottom { display: flex; justify-content: space-between; gap: 16px; border-top: 1px solid #ded5e8; padding-top: 24px; }
+@media(max-width: 650px) {
+  .sq-page .section { margin: 40px 0; }
+  .sq-hero, .sq-pair, .sq-notes { grid-template-columns: 1fr; }
+  .sq-hero img { height: auto; }
+}

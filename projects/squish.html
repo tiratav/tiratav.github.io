@@ -1,1 +1,124 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Squish! | Tirata Vittayaareekul</title><link rel="stylesheet" href="../style.css"></head><body><header><a class="name" href="../index.html">Tirata Vittayaareekul</a><nav aria-label="Main navigation"><a href="../index.html" aria-current="page">Work</a><a href="../about.html">About</a><a href="../cv.html">CV</a></nav></header><main><div class="project-head"><div class="eyebrow">Soft interfaces / Digital play</div><h1>Squish!</h1><p class="subtitle">[Project subtitle]</p><div class="meta"><div><span>Year</span>[Year]</div><div><span>Project type</span>[Individual / Team]</div><div><span>Context</span>[Course / Independent]</div></div></div><div class="placeholder wide">Hero image</div><section class="section"><div class="reading"><h2>Project Overview</h2><p class="draft">[Add project content here]</p></div></section><section class="section"><div class="reading"><h2>Project Demo</h2><p class="draft">[Add project content here]</p></div><div class="placeholder wide">Demo video</div></section><section class="section"><div class="reading"><h2>Designing a Soft Interface</h2><p class="draft">[Add project content here]</p></div><div class="grid"><figure><div class="placeholder ">Image placeholder</div><figcaption>[Caption]</figcaption></figure><figure><div class="placeholder ">Image placeholder</div><figcaption>[Caption]</figcaption></figure></div></section><section class="section"><div class="reading"><h2>Knitted Stretch Sensing</h2><p class="draft">[Add project content here]</p></div><div class="grid three"><figure><div class="placeholder square">Image</div><figcaption>[Caption]</figcaption></figure><figure><div class="placeholder square">Image</div><figcaption>[Caption]</figcaption></figure><figure><div class="placeholder square">Image</div><figcaption>[Caption]</figcaption></figure></div></section><section class="section"><div class="reading"><h2>Interaction Mechanics</h2><p class="draft">[Add project content here]</p></div><div class="placeholder wide">Image / diagram</div></section><section class="section"><div class="reading"><h2>Physical–Digital System</h2><p class="draft">[Add project content here]</p></div><div class="placeholder wide">Image / diagram</div></section><section class="section"><div class="reading"><h2>Interaction Observations</h2><p class="draft">[Add project content here]</p></div><div class="grid three"><figure><div class="placeholder square">Image</div><figcaption>[Caption]</figcaption></figure><figure><div class="placeholder square">Image</div><figcaption>[Caption]</figcaption></figure><figure><div class="placeholder square">Image</div><figcaption>[Caption]</figcaption></figure></div></section><section class="section"><div class="reading"><h2>Beyond a Single Game</h2><p class="draft">[Add project content here]</p></div></section><div class="project-nav"><span></span><a href="../index.html">All Projects</a><a href="visible-breathing.html">Visible Breath →</a></div></main><footer>© 2026 Tirata Vittayaareekul</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Squish! | Tirata Vittayaareekul</title>
+  <link rel="stylesheet" href="../style.css">
+  <link rel="stylesheet" href="../assets/images/squish/project.css">
+</head>
+<body>
+  <header>
+    <a class="name" href="../index.html">Tirata Vittayaareekul</a>
+    <nav aria-label="Main navigation">
+      <a href="../index.html">Work</a>
+      <a href="../about.html">About</a>
+      <a href="../cv.html">CV</a>
+    </nav>
+  </header>
+  <main class="sq-page">
+    <!-- PROJECT INTRO -->
+    <div class="project-head">
+      <div class="eyebrow">2026 / Tangible Interaction</div>
+      <h1>Squish!</h1>
+      <p class="subtitle">Exploring Soft Materials as Game Controllers</p>
+      <div class="meta">
+        <div><span>Project</span>Individual</div>
+        <div><span>Focus</span>Soft Interfaces &amp; Play</div>
+        <div><span>Tools</span>Machine Knitting, Arduino, p5.js</div>
+      </div>
+    </div>
+    <div class="sq-hero">
+      <img src="../assets/images/squish/cover.jpg" alt="Soft textile controller held in a hand">
+      <img src="../assets/images/squish/demo.jpg" alt="Controller connected to the Squish game on a laptop">
+    </div>
+    <section class="section">
+      <div class="reading">
+        <h2>What if the controller itself became part of the play?</h2>
+        <p>Squish! is a soft, squeezable game controller that uses knitted stretch sensing and capacitive touch to translate physical gestures into digital gameplay. Inspired by the tactile satisfaction of squishy toys, it makes the act of squeezing an integral part of the gaming experience.</p>
+      </div>
+      <!-- Add demo.mp4 here when ready: remove the comment around the video. -->
+      <!-- <video controls playsinline preload="metadata" src="../assets/images/squish/demo.mp4"></video> -->
+    </section>
+    <!-- 01 CONCEPT -->
+    <section class="section">
+      <div class="reading">
+        <div class="eyebrow">01 / Concept</div>
+        <h2>From Buttons to Deformation</h2>
+        <p>Conventional controllers often rely on discrete buttons and joysticks. Squish! explores an alternative in which the material itself becomes an input surface. A simple shooting game makes the connection between squeezing and digital action immediately visible.</p>
+      </div>
+      <figure><img src="../assets/images/squish/concept.webp" alt="Conventional controller, soft object, and Squish concept"><figcaption>Conceptual progression from button-based input to deformation as input.</figcaption></figure>
+    </section>
+    <!-- 02 MATERIAL AND STRUCTURE -->
+    <section class="section">
+      <div class="reading">
+        <div class="eyebrow">02 / Material &amp; Structure</div>
+        <h2>Designing a Soft Interface</h2>
+        <p>An inflated balloon partially filled with dried mung beans provides a deformable body with added weight. A removable fabric shell carries a knitted stretch sensor at the top and a conductive fabric touch sensor on the front. Copper thread routes electrical connections toward the base, keeping alligator clips away from the grip area.</p>
+      </div>
+      <div class="sq-pair">
+        <figure><img src="../assets/images/squish/external.webp" alt="External controller anatomy"><figcaption>External structure</figcaption></figure>
+        <figure><img src="../assets/images/squish/internal.webp" alt="Cross section showing air and mung beans inside the balloon"><figcaption>Internal structure — schematic, not to scale.</figcaption></figure>
+      </div>
+      <h3>Fabrication Process</h3>
+      <figure><img src="../assets/images/squish/fabrication.webp" alt="Machine knit, sew sensors, fill and inflate balloon, assemble controller"></figure>
+      <div class="reading"><p>The stretch sensor is machine-knitted with conductive and elastic yarn. Both textile sensors are sewn into the shell before the filled balloon is inserted and secured with a drawstring.</p></div>
+      <!-- Add sensor.gif here when ready. -->
+      <!-- <figure><img src="../assets/images/squish/sensor.gif" alt="Close-up of the knitted sensor deforming during squeezing"><figcaption>Knitted stretch sensor in motion.</figcaption></figure> -->
+    </section>
+    <!-- 03 INTERACTION -->
+    <section class="section">
+      <div class="reading">
+        <div class="eyebrow">03 / Interaction Design</div>
+        <h2>Touch, Squeeze, Release</h2>
+        <p>Touch activates the game, squeezing triggers a shot, and releasing the controller prepares it for the next interaction. The cycle connects the physical recovery of the material with the rhythm of gameplay.</p>
+      </div>
+      <figure><img src="../assets/images/squish/interaction.webp" alt="Touch for five seconds, squeeze to shoot, release below ten percent to enable the next shot"></figure>
+    </section>
+    <!-- 04 SYSTEM -->
+    <section class="section">
+      <div class="reading">
+        <div class="eyebrow">04 / Physical–Digital System</div>
+        <h2>Translating Material into Digital Input</h2>
+        <p>Arduino reads the capacitive touch and stretch sensors and sends their values to a browser-based p5.js game through Web Serial. The game interprets touch and squeeze intensity, and sends brightness values back to Arduino for LED feedback.</p>
+      </div>
+      <div class="sq-flow" aria-label="System architecture">
+        <div>Textile sensors</div><span>→</span><div>Arduino</div><span>⇄</span><div>Web Serial / p5.js</div>
+      </div>
+      <div class="sq-pair">
+        <figure><img src="../assets/images/squish/hardware.jpg" alt="Arduino and breadboard wired to textile controller"><figcaption>Hardware prototype</figcaption></figure>
+        <figure><img src="../assets/images/squish/demo.jpg" alt="Squish game running on a laptop with connected controller"><figcaption>Integrated physical and digital prototype</figcaption></figure>
+      </div>
+      <!-- Add circuit.png and game-interface.png here when available. -->
+      <!-- <figure><img src="../assets/images/squish/circuit.png" alt="Circuit schematic"><figcaption>Circuit schematic</figcaption></figure> -->
+      <!-- <figure><img src="../assets/images/squish/game-interface.png" alt="Squish game interface"><figcaption>Game interface</figcaption></figure> -->
+    </section>
+    <!-- 05 OBSERVATIONS -->
+    <section class="section">
+      <div class="reading">
+        <div class="eyebrow">05 / Interaction Observations</div>
+        <h2>Learning Through Play</h2>
+        <p>Informal playtesting with friends revealed how the shape and material of the controller influence the way people interact with it.</p>
+      </div>
+      <div class="sq-notes">
+        <div><h3>Grip placement</h3><p>Players tended to grip the widest part of the controller. A more clearly shaped grip could guide their hands toward the intended sensing area.</p></div>
+        <div><h3>Material distribution</h3><p>The mung beans add weight, but their position can restrict deformation depending on how the controller is held.</p></div>
+        <div><h3>Release feedback</h3><p>Some players continued squeezing after a shot. A clearer visual prompt could communicate when to release before shooting again.</p></div>
+      </div>
+      <!-- <video controls playsinline preload="metadata" src="../assets/images/squish/playtest.mp4"></video> -->
+    </section>
+    <!-- 06 FUTURE DIRECTIONS -->
+    <section class="section">
+      <div class="reading">
+        <div class="eyebrow">06 / Future Directions</div>
+        <h2>Beyond a Single Game</h2>
+        <p>Future iterations could explore more intuitive grip shapes and different mappings between deformation and digital behavior, including continuous movement or gradual changes in a virtual environment. These possibilities extend the controller beyond discrete shooting actions.</p>
+      </div>
+    </section>
+    <nav class="sq-bottom" aria-label="Project navigation">
+      <a href="../index.html">← All Projects</a>
+      <a href="visible-breathing.html">Next: Visible Breath →</a>
+    </nav>
+  </main>
+</body>
+</html>
