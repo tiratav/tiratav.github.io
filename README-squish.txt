@@ -1,0 +1,1 @@
+Merge assets/images/squish and replace projects/squish.html. For homepage, copy the Squish cover-media video block from index.html into your current index.html if you have made other edits. The included index.html is based on tirata-site-readable.zip. No global CSS changes required.
