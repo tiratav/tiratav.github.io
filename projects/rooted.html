@@ -17,14 +17,25 @@
     <title>Rooted | Tirata Vittayaareekul</title>
     <link rel="stylesheet" href="../style.css">
   <style>
-  .rooted-page { background:#252a24; color:#f2eee8; }
-  .rooted-page h1 { color:#c4d59f; }
-  .rooted-page h2 { color:#d6b9d9; }
-  .rooted-page header,.rooted-page footer { color:#e3e6d9; }
-  .rooted-page a:hover { color:#d6b9d9; background:none; }
-  .rooted-page a:focus-visible { outline-color:#c4d59f; }
-  .rooted-page .subtitle,.rooted-page figcaption,.rooted-page .muted,.rooted-page footer { color:#c3c9bb; }
-  .rooted-page .project-head { padding:36px 0 24px; }
+  @font-face { font-family:"Rooted Hand"; src:url("../assets/fonts/caveat-rooted.woff") format("woff"); font-style:normal; font-weight:400; font-display:swap; }
+  .rooted-page { background:#392b3d; color:#f0e5ee; overflow-x:hidden; }
+  .rooted-page main { position:relative; }
+  .rooted-page main > :not(.rooted-side-vine) { position:relative; z-index:1; }
+  .rooted-page h1 { color:#c7d99c; font-family:"Rooted Hand","Segoe Print",cursive; font-size:clamp(68px,8vw,110px); font-weight:400; letter-spacing:-.045em; line-height:.95; }
+  .rooted-page h2 { color:#e3cade; font-family:"Rooted Hand","Segoe Print",cursive; font-size:clamp(30px,3.5vw,42px); font-weight:400; letter-spacing:-.02em; line-height:1.12; }
+  .rooted-page header,.rooted-page footer { color:#f0e5ee; }
+  .rooted-page a:hover { color:#e3cadf; background:none; }
+  .rooted-page a:focus-visible { outline-color:#c7d99c; }
+  .rooted-page .subtitle,.rooted-page figcaption,.rooted-page .muted,.rooted-page footer { color:#d9c5d7; }
+  .rooted-page .project-head { min-height:180px; padding:36px 0 24px; overflow:hidden; }
+  .rooted-page .project-head h1,.rooted-page .project-head .subtitle { position:relative; z-index:1; }
+  .rooted-title-vine { position:absolute; right:12px; top:12px; width:clamp(130px,23vw,260px); height:auto; pointer-events:none; opacity:.92; }
+  .rooted-side-vine { display:none; pointer-events:none; user-select:none; }
+  @media(min-width:1250px) {
+    .rooted-side-vine { display:block; position:absolute; z-index:0; width:clamp(78px,9vw,132px); height:auto; opacity:.62; }
+    .rooted-vine-left { left:-60px; top:250px; }
+    .rooted-vine-right { right:-60px; top:540px; transform:scaleX(-1); }
+  }
   .rooted-page .subtitle { font-size:17px; }
   .rooted-intro { max-width:820px; margin:0 auto 30px; }
   .rooted-intro h2,.rooted-details h2 { margin-bottom:12px; }
@@ -33,16 +44,18 @@
   .rooted-runway img { display:block; width:100%; height:auto; border-radius:5px; }
   .rooted-runway .front img { aspect-ratio:3/4; object-fit:cover; object-position:50% 63%; }
   .rooted-runway .alternate img { aspect-ratio:3/2; object-fit:cover; }
-  .rooted-details { max-width:920px; margin:40px auto 0; padding-top:25px; border-top:1px solid #495146; }
+  .rooted-details { max-width:920px; margin:40px auto 0; padding-top:25px; border-top:1px solid #66516a; }
   .rooted-textures { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:15px; margin-top:20px; }
   .rooted-textures img { width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:5px; }
   .rooted-models { max-width:920px; margin:24px auto 0; }
-  .rooted-page footer { border-color:#495146; }
-  .rooted-page .project-nav { margin-top:44px; border-color:#495146; }
+  .rooted-page footer { border-color:#66516a; }
+  .rooted-page .project-nav { margin-top:44px; border-color:#66516a; }
   @media(max-width:550px) {
     .rooted-runway { gap:10px; }
     .rooted-textures { grid-template-columns:1fr 1fr; gap:12px; }
-    .rooted-page .project-head { padding:22px 0; }
+    .rooted-page .project-head { min-height:138px; padding:22px 0; }
+    .rooted-title-vine { width:120px; top:4px; right:0; opacity:.52; }
+    .rooted-page .subtitle { max-width:72%; }
   }
 </style>
   </head>
@@ -52,7 +65,50 @@
       </nav>
     </header>
     <main>
+    <svg class="rooted-side-vine rooted-vine-left" viewBox="0 0 130 600" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="#b9cf91" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M45 0 C94 43 27 90 57 134 S102 199 57 232 S31 306 68 344 S100 406 55 457 S40 555 78 598"/>
+    <path d="M62 56 Q103 25 118 55 Q104 78 62 56 M49 100 Q7 66 7 105 Q26 121 49 100 M65 148 Q115 124 114 160 Q89 174 65 148 M64 225 Q18 193 8 229 Q25 256 64 225 M46 284 Q1 258 5 294 Q27 305 46 284 M68 344 Q115 311 120 347 Q93 369 68 344 M72 405 Q23 372 13 409 Q34 429 72 405 M52 466 Q100 443 113 476 Q82 496 52 466 M52 528 Q6 490 7 530 Q25 551 52 528"/>
+    <path d="M118 55 Q87 55 67 56 M7 105 Q32 100 46 101 M114 160 Q90 155 68 149 M8 229 Q34 227 55 225 M5 294 Q24 290 43 284 M120 347 Q96 345 73 344 M13 409 Q39 406 65 405 M113 476 Q82 471 56 466"/>
+    <path d="M70 153 C91 189 106 183 99 200 Q85 212 82 194 M57 344 Q26 348 38 367 Q51 374 48 359"/>
+  </g>
+  <g fill="none" stroke="#d4a8ce" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M76 235 Q83 258 89 268 C78 284 72 293 76 307 Q80 324 101 323 Q126 317 119 299 Q116 284 99 268 Q92 252 89 249"/>
+    <path d="M97 281 Q87 291 86 302 Q92 315 102 310 Q114 304 106 294 Z M92 297 l2 2 M101 292 l2 2 M104 303 l2 1 M97 306 l1 2"/>
+    <path d="M37 443 Q18 429 13 443 Q10 454 28 458 Q16 473 32 478 Q46 478 42 462 Q59 469 62 455 Q61 443 46 447 Q50 431 40 431 Q32 431 37 443Z"/>
+    <circle cx="38" cy="454" r="2.4"/>
+  </g>
+</svg>
+    <svg class="rooted-side-vine rooted-vine-right" viewBox="0 0 130 600" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="#b9cf91" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M45 0 C94 43 27 90 57 134 S102 199 57 232 S31 306 68 344 S100 406 55 457 S40 555 78 598"/>
+    <path d="M62 56 Q103 25 118 55 Q104 78 62 56 M49 100 Q7 66 7 105 Q26 121 49 100 M65 148 Q115 124 114 160 Q89 174 65 148 M64 225 Q18 193 8 229 Q25 256 64 225 M46 284 Q1 258 5 294 Q27 305 46 284 M68 344 Q115 311 120 347 Q93 369 68 344 M72 405 Q23 372 13 409 Q34 429 72 405 M52 466 Q100 443 113 476 Q82 496 52 466 M52 528 Q6 490 7 530 Q25 551 52 528"/>
+    <path d="M118 55 Q87 55 67 56 M7 105 Q32 100 46 101 M114 160 Q90 155 68 149 M8 229 Q34 227 55 225 M5 294 Q24 290 43 284 M120 347 Q96 345 73 344 M13 409 Q39 406 65 405 M113 476 Q82 471 56 466"/>
+    <path d="M70 153 C91 189 106 183 99 200 Q85 212 82 194 M57 344 Q26 348 38 367 Q51 374 48 359"/>
+  </g>
+  <g fill="none" stroke="#d4a8ce" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M76 235 Q83 258 89 268 C78 284 72 293 76 307 Q80 324 101 323 Q126 317 119 299 Q116 284 99 268 Q92 252 89 249"/>
+    <path d="M97 281 Q87 291 86 302 Q92 315 102 310 Q114 304 106 294 Z M92 297 l2 2 M101 292 l2 2 M104 303 l2 1 M97 306 l1 2"/>
+    <path d="M37 443 Q18 429 13 443 Q10 454 28 458 Q16 473 32 478 Q46 478 42 462 Q59 469 62 455 Q61 443 46 447 Q50 431 40 431 Q32 431 37 443Z"/>
+    <circle cx="38" cy="454" r="2.4"/>
+  </g>
+</svg>
     <div class="project-head">
+      <svg class="rooted-title-vine" viewBox="0 0 300 194" aria-hidden="true" focusable="false">
+  <g fill="none" stroke="#b9cf91" stroke-width="1.45" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M291 4 C252 16 281 39 233 57 S178 31 151 66 S178 115 128 134 S72 139 12 190"/>
+    <path d="M254 38 Q213 4 198 33 Q219 52 254 38 M231 58 Q259 94 275 69 Q254 52 231 58 M174 57 Q125 11 118 44 Q133 64 174 57 M150 93 Q107 71 94 99 Q112 113 150 93 M124 136 Q141 173 163 158 Q149 135 124 136 M74 156 Q50 115 28 143 Q43 165 74 156"/>
+    <path d="M198 33 Q226 35 246 38 M275 69 Q248 66 234 59 M118 44 Q147 44 165 55 M94 99 Q121 96 145 93 M163 158 Q140 148 128 137"/>
+    <path d="M225 60 Q209 72 205 85 M150 66 Q157 39 145 29"/>
+  </g>
+  <g fill="none" stroke="#d4a8ce" stroke-width="1.55" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M205 84 C201 99 183 108 183 129 C181 151 204 162 226 155 C246 148 246 130 236 116 C229 103 220 99 215 84 Z"/>
+    <path d="M210 85 Q207 77 214 69 M210 104 C201 112 192 124 197 137 Q205 153 222 143 Q232 136 226 124 Z"/>
+    <path d="M207 119 l2 3 M216 115 l1 4 M219 129 l3 2 M202 132 l3 2 M212 139 l2 2 M212 126 l2 3"/>
+    <path d="M145 30 Q133 16 120 24 Q110 34 125 38 Q115 49 128 53 Q139 54 143 42 Q155 51 164 40 Q167 26 153 28 Q150 10 139 17 Q135 23 145 30Z"/>
+    <circle cx="143" cy="34" r="2.5"/>
+  </g>
+</svg>
       <h1>Rooted</h1>
       <p class="subtitle">Fashion &amp; Textile Design · Autumn 2026</p>
     </div>
