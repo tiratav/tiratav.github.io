@@ -16,7 +16,16 @@
     <meta content="width=device-width,initial-scale=1" name="viewport"/>
     <title>Work | Tirata Vittayaareekul</title>
     <link href="style.css" rel="stylesheet"/>
-  </head>
+  <style>
+.home.compact .work {max-width:var(--more)}
+.home.compact .selected {grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;padding-bottom:24px}
+.home.compact .selected .tile {grid-column:auto;align-self:start;top:0}
+.home.compact .selected .tile:nth-child(2) {top:24px}
+.home.compact .selected .cover {aspect-ratio:4/3;max-height:none}
+@media(hover:none),(pointer:coarse){.home.compact .selected .cover-media{aspect-ratio:4/3}}
+@media(max-width:650px){.home.compact .selected{grid-template-columns:1fr;padding-bottom:0}.home.compact .selected .tile:nth-child(2){top:0}}
+</style>
+</head>
   <body class="home compact">
     <header><a class="name" href="index.html">Tirata Vittayaareekul</a>
       <nav aria-label="Main navigation"><a aria-current="page" href="index.html">Work</a><a href="about.html">About</a><a href="cv.html">CV</a>
@@ -28,8 +37,9 @@
         <p>Exploring how we interact with objects, materials, and technology.</p>
         <p>Human Centered Design &amp; Engineering + Art<br/>University of Washington</p>
         <h3>Selected Work</h3>
-        <a class="index-link" href="projects/squish.html">Squish!</a><a class="index-link" href="projects/visible-breathing.html">Visible Breath</a><a class="index-link" href="projects/bloom.html">Bloom</a><a class="index-link" href="projects/blue-hour.html">Blue Hour</a>
+        <a class="index-link" href="projects/squish.html">Squish!</a><a class="index-link" href="projects/visible-breathing.html">Visible Breath</a><a class="index-link" href="projects/bloom.html">Bloom</a>
         <h3>More Work</h3>
+        <a class="index-link" href="projects/blue-hour.html">Blue Hour</a>
         <a class="index-link" href="projects/to-hold-and-be-held.html">To Hold and Be Held</a><a class="index-link" href="projects/2d-figures.html">2D Figures Welcome, 3D Humans Stay Grounded</a><a class="index-link" href="projects/utensil.html">Utensil for Talking to the Clouds</a><a class="index-link" href="projects/interactive-puzzle.html">Interactive Puzzle</a><a class="index-link" href="projects/glass-weaving-frame.html">Glass Weaving Frame</a><a class="index-link" href="projects/rooted.html">Rooted</a><a class="index-link" href="projects/fashion-2025.html">魑魅魍魉</a><a class="index-link" href="projects/ball-animation.html">Ball Animation</a><a class="index-link" href="projects/animation-capstone.html">Animation Capstone</a>
       </aside>
       <article class="gallery-content">
@@ -84,7 +94,12 @@
                   <span aria-hidden="true" class="signal">→</span>
                 </div>
               </div>
-            </a><a class="tile" href="projects/blue-hour.html">
+            </a>
+          </div>
+        </section>
+        <section class="work">
+          <h2>More Work</h2>
+          <div class="grid three archive"><a class="tile" href="projects/blue-hour.html">
               <div class="face">
                 <div class="placeholder cover" style="--cover:#C9D1E3">
                   <div class="cover-media" data-image="assets/images/blue-hour/cover.jpg">Project cover</div>
@@ -99,12 +114,7 @@
                   <span aria-hidden="true" class="signal">→</span>
                 </div>
               </div>
-            </a>
-          </div>
-        </section>
-        <section class="work">
-          <h2>More Work</h2>
-          <div class="grid three archive"><a class="tile" href="projects/to-hold-and-be-held.html">
+            </a><a class="tile" href="projects/to-hold-and-be-held.html">
               <div class="face">
                 <div class="placeholder cover" style="--cover:#DCDDE5">
                   <div class="cover-media" data-image="assets/images/to-hold-and-be-held/cover.jpg">Project cover</div>
