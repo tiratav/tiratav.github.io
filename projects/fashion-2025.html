@@ -37,7 +37,16 @@ body.spirit-fashion{background:#f2e9ed;color:#36283d}
 .spirit-fashion .editorial-row .full-studio{max-width:410px;justify-self:center}
 .spirit-fashion .showcase{background:#403248;color:#fcf5fb;padding:clamp(20px,4vw,50px);border-radius:2px;margin:0 auto 44px;max-width:1020px}
 .spirit-fashion .showcase h2{font:italic clamp(26px,4vw,38px)/1.2 Georgia,serif;margin:0 0 20px;color:inherit}
-.spirit-fashion .show-row{grid-template-columns:1fr 1.65fr;gap:22px}
+.spirit-fashion .show-row{grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;align-items:start}
+.spirit-fashion .show-row img{aspect-ratio:2/3;object-fit:cover}
+.spirit-fashion .collection-portrait{max-width:740px;margin:28px auto 0}
+.spirit-fashion .material-details{max-width:880px;margin:0 auto 48px}
+.spirit-fashion .material-details h2{font:italic clamp(26px,4vw,36px)/1.2 Georgia,serif;margin:0 0 16px;color:#4b3652}
+.spirit-fashion .detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.spirit-fashion .detail-grid img{aspect-ratio:1/1;object-fit:cover}
+.spirit-fashion .material-details figcaption{color:#68536b}
+.spirit-fashion .techniques{line-height:1.6;margin:0 0 18px}
+@media(max-width:650px){.spirit-fashion .detail-grid{gap:10px}.spirit-fashion .material-details{margin-bottom:32px}.spirit-fashion .showcase .show-row{grid-template-columns:1fr 1fr;gap:10px}.spirit-fashion .showcase .show-row figure:last-child{grid-column:1/-1;width:65%;justify-self:center}}
 .spirit-fashion figcaption{font-size:.8rem;line-height:1.5;margin-top:8px;color:#e0cfdd}
 .spirit-fashion .project-nav{margin-top:40px}
 @media(max-width:650px){.spirit-fashion main{padding-top:12px}.spirit-fashion .fashion-hero{gap:6px}.spirit-fashion .intro{margin:24px auto 32px}.spirit-fashion .editorial-row,.spirit-fashion .show-row{grid-template-columns:1fr;gap:22px}.spirit-fashion .editorial-row .full-studio{max-width:100%}.spirit-fashion .showcase{padding:16px}.spirit-fashion h1{letter-spacing:.08em}}
@@ -56,23 +65,33 @@ body.spirit-fashion{background:#f2e9ed;color:#36283d}
         <p class="design-credit">Co-designed with Ashley Ding</p>
       </div>
       <section class="fashion-hero" aria-label="Two featured looks">
-        <figure><img src="../assets/images/fashion-2025/green-detail.webp" alt="Turquoise dress with lime-green characters and flowing pink fabric"></figure>
         <figure><img src="../assets/images/fashion-2025/lavender-detail.webp" alt="Lavender openwork dress with green characters and a draped neckline"></figure>
+        <figure><img src="../assets/images/fashion-2025/green-detail.webp" alt="Turquoise dress with lime-green characters and flowing pink fabric"></figure>
       </section>
       <section class="intro">
-        <p>Inspired by <span lang="zh">魑魅魍魉</span>, a collective term in Chinese mythology for supernatural spirits often associated with danger and disruption, this collection reinterprets mythological female spirits traditionally portrayed as monstrous. Through four looks, we challenge the historical demonization of women, transforming these figures into expressions of feminine power through form, layering, and movement.</p>
-        <p>I designed the turquoise and lavender looks for my first fashion show as part of this four-look collection, co-designed with Ashley Ding.</p>
+        <p>Inspired by <span lang="zh">魑魅魍魉</span>, a collective term for supernatural spirits in Chinese mythology, this collection brings four distinct yaoguai to life: <span lang="zh">魑、魅、魍、魉</span>. Through these four looks, we reinterpret mythological female spirits traditionally portrayed as monstrous and challenge the historical demonization of women, transforming these figures into expressions of feminine power through form, layering, and movement.</p>
+        <p>I designed the looks for <span lang="zh">魍</span> (Wang) and <span lang="zh">魉</span> (Liang), which marked my first fashion show.</p>
       </section>
       <section class="editorial-row" aria-label="Studio photographs">
-        <figure class="full-studio"><img loading="lazy" src="../assets/images/fashion-2025/green-full.webp" alt="Full-length studio photograph of the turquoise look"></figure>
         <figure class="wide-studio"><img loading="lazy" src="../assets/images/fashion-2025/lavender-studio.webp" alt="Reclining studio portrait showing the full lavender look"></figure>
+        <figure class="full-studio"><img loading="lazy" src="../assets/images/fashion-2025/green-full.webp" alt="Full-length studio photograph of the turquoise look"></figure>
+      </section>
+      <section class="material-details">
+        <h2>Material &amp; Craft</h2>
+        <p class="techniques">I used crochet, knitting, and both hand and machine sewing to create the garments, and flameworking to make a glass necklace.</p>
+        <div class="detail-grid">
+          <figure><img loading="lazy" src="../assets/images/fashion-2025/hood-detail.webp" alt="Close-up of the draped lavender hood and neckline"><figcaption>Draped hood and textile details.</figcaption></figure>
+          <figure><img loading="lazy" src="../assets/images/fashion-2025/glass-necklace.webp" alt="Handmade transparent glass necklace with droplet and star-shaped pendants"><figcaption>Glass necklace made through flameworking.</figcaption></figure>
+        </div>
       </section>
       <section class="showcase">
         <h2>On the Runway</h2>
         <div class="show-row">
-          <figure><img loading="lazy" src="../assets/images/fashion-2025/runway.webp" alt="Lavender dress worn on the runway"><figcaption>The lavender look on the runway.</figcaption></figure>
-          <figure><img loading="lazy" src="../assets/images/fashion-2025/cover.jpg" alt="Group studio portrait of four models wearing different designs"><figcaption>Group portrait of the four-look collection. My designs are the turquoise and lavender looks.</figcaption></figure>
+          <figure><img loading="lazy" src="../assets/images/fashion-2025/runway.webp" alt="Lavender openwork dress on the runway"></figure>
+          <figure><img loading="lazy" src="../assets/images/fashion-2025/green-runway.webp" alt="Turquoise look with pink fabric on the runway"></figure>
+          <figure><img loading="lazy" src="../assets/images/fashion-2025/collection-runway.webp" alt="Models walking the runway in the four-look collection"></figure>
         </div>
+        <figure class="collection-portrait"><img loading="lazy" src="../assets/images/fashion-2025/cover.jpg" alt="Group studio portrait of the four looks"><figcaption>The complete four-look collection.</figcaption></figure>
         <p class="model-credit">Featured models: Madelyn Lee, Chelsea Qiu Xiaoxi, Aislinn Radek, Angelina Sung</p>
       </section>
       <div class="project-nav"><a href="../index.html">All Projects</a></div>
