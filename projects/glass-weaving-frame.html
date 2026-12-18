@@ -16,8 +16,31 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Glass Weaving Frame | Tirata Vittayaareekul</title>
     <link rel="stylesheet" href="../style.css">
+  <style>
+  .loom-page { background:#F5F7F2; color:#30382f; }
+  .loom-page .subtitle,.loom-page figcaption,.loom-page footer { color:#697267; }
+  .loom-page .project-head { padding:36px 0 26px; }
+  .loom-page .subtitle { font-size:17px; }
+  .loom-hero { display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:40px; align-items:center; }
+  .loom-hero figure,.loom-process figure { margin:0; min-width:0; }
+  .loom-hero img { width:100%; height:auto; }
+  .loom-overview h2,.loom-process h2 { margin:0 0 12px; }
+  .loom-process { margin:42px 0 0; padding-top:26px; border-top:1px solid #dce3d6; }
+  .loom-process > p { max-width:800px; }
+  .loom-steps { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px 24px; margin-top:24px; }
+  .loom-steps img { width:100%; aspect-ratio:4/3; object-fit:cover; }
+  .loom-steps figure:first-child img { object-position:50% 71%; }
+  .loom-steps figcaption strong { display:block; color:#30382f; font-size:16px; font-weight:500; }
+  .loom-page .project-nav { margin-top:46px; border-color:#dce3d6; }
+  @media(max-width:700px) {
+    .loom-hero { grid-template-columns:1fr; gap:24px; }
+    .loom-steps { gap:20px 14px; }
+    .loom-page .project-head { padding:20px 0 22px; }
+  }
+  @media(max-width:450px) { .loom-steps { grid-template-columns:1fr; } }
+</style>
   </head>
-  <body>
+  <body class="loom-page">
     <header><a class="name" href="../index.html">Tirata Vittayaareekul</a>
       <nav aria-label="Main navigation"><a href="../index.html" aria-current="page">Work</a><a href="../about.html">About</a><a href="../cv.html">CV</a>
       </nav>
@@ -25,22 +48,30 @@
     <main>
       <div class="project-head">
         <h1>Glass Weaving Frame</h1>
-        <p class="subtitle">Glass / Material exploration</p>
+        <p class="subtitle">Glass / Textile Practice · Spring 2026</p>
       </div>
-      <div class="placeholder wide">Hero image</div>
-      <section class="section reading">
-        <h2>Overview</h2>
-        <p class="draft">[Add project content]</p>
-      </section>
-      <section class="section">
-        <h2>Gallery</h2>
-        <div class="grid">
-          <div class="placeholder">Image</div>
-          <div class="placeholder">Image</div>
+      <section class="loom-hero">
+        <figure>
+          <img src="../assets/images/glass-weaving-frame/cover.jpg" alt="Green glass loom with woven yarn and colorful handmade glass buttons, pendants and rings">
+          <figcaption>Finished glass loom with a woven piece.</figcaption>
+        </figure>
+        <div class="loom-overview">
+          <h2>Overview</h2>
+          <p>While learning the pâte de verre technique, I was also developing a strong interest in weaving. I became curious about whether glass, a material often associated with fragility, could be used to make a functional weaving tool.</p>
+          <p>I designed a thicker glass frame to see if it could withstand the tension of the warp threads. I then used the finished loom to create a small woven piece, incorporating glass buttons, pendants and rings I had made previously.</p>
         </div>
       </section>
-      <div class="project-nav"><a href="../index.html">All Projects</a>
-      </div>
+      <section class="loom-process">
+        <h2>Making Process</h2>
+        <p>I began by hand-shaping a clay model of the loom with notches to hold the warp threads. After creating a plaster-silica mold, I removed the clay and packed the mold with colored glass frit. The glass was then fired in a kiln to form the loom.</p>
+        <div class="loom-steps">
+          <figure><img src="../assets/images/glass-weaving-frame/process-01.webp" loading="lazy" alt="Hand-shaped gray clay model with notches along opposite sides"><figcaption><strong>Clay model</strong>Hand-shaping the loom and its notches.</figcaption></figure>
+          <figure><img src="../assets/images/glass-weaving-frame/process-02.webp" loading="lazy" alt="Refractory mold with open cavity after removing the clay"><figcaption><strong>Mold making</strong>Preparing the refractory mold.</figcaption></figure>
+          <figure><img src="../assets/images/glass-weaving-frame/process-03.webp" loading="lazy" alt="Pale green glass frit beside the mold"><figcaption><strong>Glass frit</strong>Preparing colored glass granules.</figcaption></figure>
+          <figure><img src="../assets/images/glass-weaving-frame/process-04.webp" loading="lazy" alt="Mold cavity filled with glass frit before firing"><figcaption><strong>Packing the mold</strong>Filling the mold before kiln firing.</figcaption></figure>
+        </div>
+      </section>
+      <div class="project-nav"><a href="../index.html">← All Projects</a><a href="rooted.html">Next Project →</a></div>
     </main>
     <footer>© 2026 Tirata Vittayaareekul</footer>
   </body>
