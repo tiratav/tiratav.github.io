@@ -161,7 +161,7 @@
     });
     status.textContent='';
   }
-  board.hidden=false;reset.hidden=false;
+  board.removeAttribute('hidden');reset.hidden=false;
   document.getElementById('puzzle-fallback').hidden=true;
   init();
   reset.addEventListener('click',init);
