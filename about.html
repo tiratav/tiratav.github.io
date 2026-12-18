@@ -14,24 +14,46 @@
     </script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="Meet Tirata Vittayaareekul, an art and Human Centered Design &amp; Engineering student exploring making, materials and interaction.">
     <title>About | Tirata Vittayaareekul</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="about.css">
+    <script src="about.js" defer></script>
   </head>
-  <body>
+  <body class="about-page">
     <header><a class="name" href="index.html">Tirata Vittayaareekul</a>
       <nav aria-label="Main navigation"><a href="index.html">Work</a><a href="about.html" aria-current="page">About</a><a href="cv.html">CV</a>
       </nav>
     </header>
     <main>
-      <section class="empty">
-        <h1>About</h1>
-        <div class="section grid">
-          <div>
-            <p class="draft">[Biography and interests]</p>
-            <p class="draft">[Contact information]</p>
-          </div>
-          <div class="placeholder ">Portrait</div>
+      <section class="about-intro" aria-labelledby="about-title">
+        <figure class="about-film">
+          <video id="woodshop-video" muted loop playsinline preload="metadata" poster="assets/about-woodshop.jpg" aria-label="A time-lapse of Tirata working in the woodshop">
+            <source src="assets/about-woodshop.mp4" type="video/mp4">
+          </video>
+          <figcaption><span>Usually making something.</span><button type="button" id="video-toggle" aria-label="Play woodshop video">Play <span aria-hidden="true">▶</span></button></figcaption>
+        </figure>
+        <div class="about-bio">
+          <h1 id="about-title">Hi, I'm Tirata!</h1>
+          <p>I'm currently pursuing a double degree in Human Centered Design &amp; Engineering and Art (3D4M) at the University of Washington in Seattle.</p>
+          <p><strong>I love making things.</strong> My practice moves between art, design, and technology, and I'm drawn to the possibilities that emerge when these disciplines come together. I enjoy experimenting with different materials and finding unexpected ways to bring traditional craft and technology together.</p>
+          <p>I'm curious about how the things we make can invite interaction, spark curiosity, and create connections between people. For me, making is not only a way to express ideas but also a way to discover them.</p>
         </div>
+      </section>
+      <section class="about-curiosities" aria-labelledby="curiosity-title">
+        <div class="curiosity-heading">
+          <div>
+            <h2 id="curiosity-title">Things I'm curious about...</h2>
+            <p id="puzzle-hint">See how they fit together.</p>
+          </div>
+          <button type="button" id="puzzle-reset" hidden>↻ Reset</button>
+        </div>
+        <p class="about-sr-only" id="puzzle-instructions">Drag pieces together. Matching edges connect and can then move together. Use the arrow keys to move a focused piece, Shift plus an arrow to move farther, and Enter to snap nearby matching pieces.</p>
+        <svg id="curiosity-puzzle" aria-label="Interactive puzzle of my interests" aria-describedby="puzzle-instructions" hidden></svg>
+        <ul id="puzzle-fallback">
+          <li>Tangible Interaction</li><li>Smart Textiles</li><li>Soft Interfaces</li><li>Craft &amp; Computation</li><li>Material Exploration</li><li>Human Connection</li><li>Play &amp; Curiosity</li><li>Everyday Objects</li><li>Making Things Move</li>
+        </ul>
+        <p id="puzzle-status" class="about-sr-only" aria-live="polite"></p>
       </section>
     </main>
     <footer>© 2026 Tirata Vittayaareekul</footer>
