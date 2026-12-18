@@ -16,32 +16,37 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Utensil for Talking to the Clouds | Tirata Vittayaareekul</title>
     <link rel="stylesheet" href="../style.css">
-  </head>
-  <body>
+  <style>
+body.clouds{background:#eaf3f9;color:#34465d}
+.clouds header,.clouds footer{position:relative;z-index:2}
+.clouds footer,.clouds .project-nav{border-color:#cbdce8;color:#536b7e}
+.clouds main{max-width:1050px;position:relative;padding:38px 32px 55px}
+.clouds .cloud-content{position:relative;z-index:1}
+.cloud-decoration{position:absolute;pointer-events:none;fill:#fff;opacity:.72;width:clamp(100px,19vw,215px)}
+.cloud-decoration.c1{top:0;right:0;transform:rotate(-4deg)}
+.cloud-decoration.c2{top:38%;left:-12px;width:145px}
+.cloud-decoration.c3{bottom:5%;right:2%;width:160px}
+.cloud-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.94fr);gap:clamp(24px,5vw,60px);align-items:center}
+.cloud-hero img{width:100%;max-width:460px;justify-self:center;height:auto;border-radius:6px}
+.cloud-hero h1{font:italic clamp(36px,5.5vw,60px)/1.08 Georgia,serif;letter-spacing:-.04em}
+.cloud-hero .subtitle{font-size:16px;color:#516b81;margin:16px 0 24px}
+.cloud-hero p,.cloud-process p{line-height:1.7}
+.cloud-process{max-width:880px;margin:54px auto 0}
+.cloud-process h2{font:italic 28px Georgia,serif}
+.cloud-process p{max-width:680px;margin:12px 0 18px}
+.cloud-photos{display:flex;align-items:flex-start;gap:12px}
+.cloud-photos img{width:0;min-width:0;height:auto;aspect-ratio:auto;border-radius:6px}
+.cloud-photos .process{flex:0.8112 1 0}
+.cloud-photos .detail{flex:1.3333 1 0}
+.clouds .project-nav{margin-top:45px}
+@media(max-width:700px){.clouds main{padding:20px 20px 36px}.cloud-hero{grid-template-columns:1fr;gap:24px}.cloud-hero .cloud-copy{grid-row:1}.cloud-hero img{max-width:380px}.cloud-process{margin-top:40px}.cloud-decoration{opacity:.5}.cloud-photos{gap:8px}}
+</style></head>
+  <body class="clouds">
     <header><a class="name" href="../index.html">Tirata Vittayaareekul</a>
       <nav aria-label="Main navigation"><a href="../index.html" aria-current="page">Work</a><a href="../about.html">About</a><a href="../cv.html">CV</a>
       </nav>
     </header>
-    <main>
-      <div class="project-head">
-        <h1>Utensil for Talking to the Clouds</h1>
-        <p class="subtitle">Experimental object</p>
-      </div>
-      <div class="placeholder wide">Hero image</div>
-      <section class="section reading">
-        <h2>Overview</h2>
-        <p class="draft">[Add project content]</p>
-      </section>
-      <section class="section">
-        <h2>Gallery</h2>
-        <div class="grid">
-          <div class="placeholder">Image</div>
-          <div class="placeholder">Image</div>
-        </div>
-      </section>
-      <div class="project-nav"><a href="../index.html">All Projects</a>
-      </div>
-    </main>
+    <main><svg class="cloud-decoration c1" viewBox="0 0 200 92" aria-hidden="true"><path d="M19 77C-4 73 1 44 22 39C25 20 46 13 65 23C83 -2 115 3 129 23C151 9 177 27 177 43C206 40 208 76 181 79C141 86 54 85 19 77Z"/></svg><svg class="cloud-decoration c2" viewBox="0 0 200 92" aria-hidden="true"><path d="M19 77C-4 73 1 44 22 39C25 20 46 13 65 23C83 -2 115 3 129 23C151 9 177 27 177 43C206 40 208 76 181 79C141 86 54 85 19 77Z"/></svg><svg class="cloud-decoration c3" viewBox="0 0 200 92" aria-hidden="true"><path d="M19 77C-4 73 1 44 22 39C25 20 46 13 65 23C83 -2 115 3 129 23C151 9 177 27 177 43C206 40 208 76 181 79C141 86 54 85 19 77Z"/></svg><div class="cloud-content"><section class="cloud-hero"><img class="" src="../assets/images/utensil/hero.jpg" alt="Full wooden fork and spoon sculpture installed outdoors"><div class="cloud-copy"><h1>Utensil for Talking to the Clouds</h1><p class="subtitle">Wood Sculpture · Autumn 2026</p><p>What kind of utensil would we need to reach the clouds?</p><p>I enlarged two familiar everyday objects, a fork and a spoon, and transformed them into a tall wooden sculpture that reaches toward the sky. The utensils are connected through adjustable wooden joints, allowing them to rotate and change their positions.</p><p>By playing with scale and movement, I wanted to give these ordinary objects an unfamiliar and imaginary purpose.</p></div></section><section class="cloud-process"><h2>Process &amp; Details</h2><p>The sculpture was constructed from wood using bolts and adjustable joints. Its movable structure allows the utensils to be repositioned and folded.</p><div class="cloud-photos"><img class="process" src="../assets/images/utensil/process.jpg" alt="Wooden pieces and tools during construction" loading="lazy"><img class="detail" src="../assets/images/utensil/cover.jpg" alt="Close-up of the wooden fork and spoon reaching toward clouds" loading="lazy"></div></section><div class="project-nav"><a href="../index.html">All Projects</a></div></div></main>
     <footer>© 2026 Tirata Vittayaareekul</footer>
   </body>
 </html>
