@@ -1,0 +1,76 @@
+/* The original textile illustrations are rebuilt as live, layered fabric objects. */
+#digitalLayer{position:absolute;inset:0;display:none;z-index:6;border-radius:13px;overflow:hidden;box-shadow:inset 0 0 16px #8c755926}
+#digitalLayer.active{display:block}
+.cloth-spread{position:absolute;inset:0;overflow:hidden;container-type:inline-size;background-color:#efdfc3;background-image:radial-gradient(ellipse at 38% 37%,#fff1d92c,transparent 45%),radial-gradient(ellipse at 85% 91%,#c8a47c26,transparent 65%),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.19'/%3E%3C/svg%3E");background-blend-mode:screen,multiply,multiply;font-family:Caveat,cursive;color:#5d493e;line-height:1.08}
+.cloth-spread::before{content:"";position:absolute;inset:1.25%;border:1px dashed #a28b6b58;border-radius:11px;pointer-events:none;z-index:8}
+.cloth-spread::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 47%,#fff7df26 49%,#92745035 50%,#fff6e529 51%,transparent 54%);z-index:7;pointer-events:none}
+.cloth-art{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible}
+.felt-heading{position:absolute;display:flex;flex-wrap:wrap;align-content:center;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:4.9cqw;line-height:.9;letter-spacing:-.03em;color:#e0c5e3;filter:drop-shadow(2px 4px 2px #60422a44);transform:rotate(-3deg)}
+.felt-heading span{display:inline-block;background-color:#98715a;border:1px solid #805b45;border-radius:18% 15% 20% 12%;box-shadow:inset 0 1px 2px #d0a18c80,inset 0 -2px 3px #59392760;margin:0 .4cqw .65cqw;padding:.25cqw .65cqw .45cqw;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='90' height='90'%3E%3Cfilter id='f'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23f)' opacity='.15'/%3E%3C/svg%3E");background-blend-mode:multiply;text-shadow:0 1px 1px #fbe5ef55}
+.felt-heading.light span{background-color:#eee3cf;color:#66513e;border-color:#c3aa8c}
+.felt-heading.light span.accent{color:#af718e}
+.felt-heading.pink span{color:#b9698d;background-color:#eac4d3;border-color:#d49bb1;text-shadow:none}
+.art-tag{position:absolute;z-index:3;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:.55cqw .7cqw;border:0;border-radius:24% 20% 21% 18% / 28% 32% 26% 29%;font-family:Caveat,cursive;font-weight:700;font-size:2.7cqw;line-height:.98;color:#604b3f;background-color:#f6efdc;box-shadow:0 0 0 .55cqw #9a755e,0 .4cqw .55cqw .55cqw #76523755,inset 0 .18cqw .35cqw #fffefa;transform:rotate(var(--r,0deg));transition:transform .23s,box-shadow .23s,background-color .23s;user-select:none;overflow:hidden}
+button.art-tag{cursor:pointer}
+button.art-tag:hover,button.art-tag:focus-visible{transform:rotate(var(--r,0deg)) translateY(-.5cqw);box-shadow:0 0 0 .55cqw #9a755e,0 .7cqw .8cqw .5cqw #76523755,inset 0 .18cqw .35cqw #fffefa}
+button.art-tag.selected{transform:rotate(var(--r,0deg)) translateY(-.4cqw);background-color:#fff4c6;box-shadow:0 0 0 .55cqw #b28b52,0 .8cqw .8cqw .5cqw #76523755,inset 0 .18cqw .35cqw #fffefa}
+.art-tag.long{font-size:2.25cqw;font-weight:400;line-height:1.02}
+.art-tag.yellow{background-color:#ebd78d;color:#ae6687;box-shadow:0 0 0 .35cqw #dbc16e,0 .5cqw .6cqw .2cqw #80603844,inset 0 .1cqw .5cqw #fff2be}
+.art-tag.yellow.selected{background-color:#f5ebac;box-shadow:0 0 0 .45cqw #b4768a,0 .5cqw .6cqw .2cqw #80603844}
+.art-tag.oval{border-radius:45% 50% 46% 52% / 50% 47% 52% 46%;background:#eae7f0}
+.art-tag.oval b{font-size:2.6cqw;font-weight:700}
+.art-tag.oval small{font-size:1.85cqw;font-weight:400;line-height:1.02;margin-top:.3cqw;max-width:94%;display:block}
+.art-tag.cycle{font-size:2.7cqw;line-height:1.02}
+.art-tag.cycle small{font-size:2.1cqw}
+.art-tag.tip{font-size:2.45cqw;font-weight:400;line-height:1.02;padding:.5cqw 1cqw;border-radius:17% 15% 21% 18% / 31% 35% 30% 34%;background:#eae4e5}
+.art-tag.tip.selected{background:#e6eac9;box-shadow:0 0 0 .55cqw #8a9563,0 .6cqw .7cqw .55cqw #76523755}
+.flower-petal{position:absolute;z-index:4;border:0;display:grid;place-items:center;font-family:Caveat,cursive;font-size:2.65cqw;line-height:.92;font-weight:700;color:#ad6288;background:linear-gradient(115deg,#edc7d6,#d8a0b9);border-radius:49% 52% 45% 49% / 44% 42% 58% 56%;box-shadow:inset .2cqw .2cqw .55cqw #fce3e6,inset -.2cqw -.35cqw .6cqw #aa718c55,0 .45cqw .55cqw #76533e55;transform:rotate(var(--r,0deg));padding:.85cqw;transition:transform .25s,filter .25s;user-select:none}
+.flower-petal span{background-color:#f8eee4;display:grid;place-items:center;border-radius:inherit;width:100%;height:100%;padding:.4cqw;text-align:center;box-shadow:inset .15cqw .2cqw .3cqw #fff8f0;white-space:normal}
+button.flower-petal{cursor:pointer}
+button.flower-petal:hover,button.flower-petal.selected{transform:rotate(var(--r,0deg)) translateY(-.4cqw) scale(1.055);filter:saturate(1.18)}
+button.flower-petal.selected span{background-color:#fff5bd}
+.flower-center{position:absolute;z-index:5;border-radius:50% 46% 49% 52%;background:radial-gradient(ellipse at 35% 29%,#d5de9a,#aabb6a 90%);box-shadow:inset .25cqw .3cqw .4cqw #e6edb6,inset -.3cqw -.3cqw .55cqw #8997527a,.1cqw .35cqw .6cqw #7d664754;display:grid;place-items:center;color:#6d783b;font:700 2.1cqw/1 Caveat,cursive;border:1px dashed #a1aa66}
+.model-piece{transition:filter .2s,opacity .2s;filter:drop-shadow(1.5px 3px 2px #73473432)}
+.model-piece.selected{filter:drop-shadow(0 0 5px #fff5a1) drop-shadow(0 0 2px #ae6b85);}
+.model-thread{fill:none;stroke:#856450;stroke-width:2.9;stroke-linecap:round;opacity:.8;filter:drop-shadow(0 1px .6px #6e543e45);transition:stroke .25s,stroke-width .25s}
+.model-thread.selected{stroke:#c66d91;stroke-width:4.8;opacity:1}
+.diag-label{position:absolute;font:700 2.0cqw/1 Caveat,cursive;color:#715c57;z-index:2;transform:rotate(var(--r,0deg))}
+.tampon-pocket{position:absolute;z-index:3;left:60%;top:77%;width:13%;height:19%;border-radius:3% 4% 14% 10%;background:linear-gradient(115deg,#eee4ce,#f8efe0 32%,#e7d8c2 95%);box-shadow:inset 0 -.45cqw .55cqw #afa08745,inset 0 .3cqw .3cqw #fff5dd,0 .35cqw .6cqw #87674455;transform:rotate(2deg);pointer-events:none}
+.tampon-pocket:after{content:"";position:absolute;inset:5%;border:1px dashed #b5a389;border-radius:inherit}
+.tampon-token{position:absolute;z-index:4;left:62.2%;top:71.5%;width:8.5%;height:14%;border:0;background:transparent;transition:transform .45s;transform:rotate(-2deg);padding:0;cursor:pointer;filter:drop-shadow(.2cqw .3cqw .3cqw #866f5355)}
+.tampon-token:before{content:"";position:absolute;width:28%;height:90%;background:linear-gradient(90deg,#e2d7c5,#fffaf0,#e8decc);border-radius:45% 45% 16% 15% / 20% 20% 8% 8%;top:0;left:36%;border:1px solid #c6b99f;box-shadow:inset 0 0 .5cqw #977b4f26}
+.tampon-token:after{content:"";position:absolute;width:60%;height:52%;left:18%;top:68%;border:1.4px solid #d6c5a6;border-left:none;border-top:none;border-radius:40%;transform:rotate(28deg);z-index:-1}
+.tampon-token.selected{transform:translate(-.5cqw,-7cqw) rotate(-10deg)}
+.product-note{font-size:2.0cqw}
+.pad-token .wing{transition:transform .4s,opacity .4s}
+.pad-token.folded .wing.left{transform:translateX(1.7cqw) rotateY(80deg);opacity:.3}
+.pad-token.folded .wing.right{transform:translateX(-1.7cqw) rotateY(-80deg);opacity:.3}
+@media(max-width:650px){.art-tag.long{font-size:2.6cqw}.art-tag.tip{font-size:2.65cqw}.art-tag.oval small{font-size:2.0cqw}.art-tag.oval b{font-size:2.7cqw}}
+/* Match the physical book's pink-petal flower and padded yellow diagram flap. */
+.flower-petal{background-color:#dca1bc}
+.flower-center{background-color:#b7ca78}
+.tampon-pocket{background-color:#eee1cc}
+.cycle-arrows .model-thread{stroke-width:7;stroke:#94725b}
+.cycle-arrows .model-thread.selected{stroke:#c16d91;stroke-width:9}
+.vulva-title{position:absolute;z-index:3;left:5.1%;top:5.6%;width:23.5%;height:34%;display:flex;flex-direction:column;justify-content:center;align-items:center;background-color:#e6b7cb;color:#b66b8d;font:700 5.7cqw/.97 Caveat,cursive;transform:rotate(-4deg);border-radius:12% 10% 14% 10% / 8% 11% 8% 8%;box-shadow:0 .5cqw .6cqw #73513a60,inset 0 0 .7cqw #f9ddeb;border:1px solid #c88eaa}
+.vulva-title span{display:block}
+.vulva-title::after{content:"";position:absolute;inset:5%;border:1px dashed #b87d9c68;border-radius:inherit}
+button.flower-petal:hover{transform:rotate(var(--r,0deg));filter:saturate(1.2)}
+button.flower-petal.selected:hover{transform:rotate(var(--r,0deg)) translateY(-.4cqw) scale(1.055)}
+button.art-tag:hover{transform:rotate(var(--r,0deg))}
+button.art-tag.selected:hover{transform:rotate(var(--r,0deg)) translateY(-.4cqw)}
+.flap-card{transition:transform .45s cubic-bezier(.2,.7,.2,1);transform:translateX(0)}
+.flap-card.selected{transform:translateX(88px)}
+button.vulva-title{cursor:pointer;padding:0}
+button.vulva-title:hover{filter:brightness(1.04)}
+/* Thread endpoints sit on the modeled anatomical parts. */
+.thread-end{fill:#8d6a56;stroke:#f8e5cf;stroke-width:1;opacity:.88;transition:fill .2s,r .2s}
+.thread-end.selected{fill:#c45687;stroke:#fff3d6;stroke-width:1.8;r:5}
+.model-thread{stroke-width:2.2;opacity:.76}
+.model-thread.selected{stroke:#bc6686;stroke-width:4.5;opacity:1}
+.tampon-token{transition:left .45s cubic-bezier(.25,.7,.2,1),top .45s cubic-bezier(.25,.7,.2,1),transform .45s cubic-bezier(.25,.7,.2,1);touch-action:none;cursor:grab;z-index:9}
+.tampon-token.dragging{transition:none;cursor:grabbing;transform:rotate(23deg)}
+.tampon-token.positioned{left:78.6%;top:50.6%;transform:rotate(23deg)}
+.tampon-target{opacity:.48;transition:opacity .2s}
+.cloth-spread.tampon-dragging .tampon-target{opacity:1;stroke:#fff6aa}
+.cloth-spread.tampon-placed .tampon-target{opacity:.16}
