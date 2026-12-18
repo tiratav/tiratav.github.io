@@ -103,7 +103,6 @@
 .about-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
 @media(max-width: 760px) {
   .about-intro { grid-template-columns: 1fr; gap: 28px; padding: 36px 0; }
-  .about-bio { grid-row: 1; }
   .about-bio h1 { margin-bottom: 16px; }
   .about-bio p { font-size: 15px; }
   .about-curiosities { padding: 28px 0 32px; }

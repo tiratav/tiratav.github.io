@@ -42,7 +42,7 @@
       +' '+edge(W,H,-W,0,r<2?vertical[r][c]:0)
       +' '+edge(0,H,0,-H,c?-horizontal[r][c-1]:0)+' Z';
   }
-  let pieces=[], boardW=1080, boardH=340, drag=null, layoutMode;
+  let pieces=[], boardW=1080, boardH=490, drag=null, layoutMode;
   function svg(tag,attrs={}) {
     const e=document.createElementNS(NS,tag);
     Object.entries(attrs).forEach(([k,v])=>e.setAttribute(k,v));
@@ -72,18 +72,21 @@
         if (a.group===b.group || Math.abs(a.r-b.r)+Math.abs(a.c-b.c)!==1) continue;
         const dx=b.x+(a.c-b.c)*W-a.x, dy=b.y+(a.r-b.r)*H-a.y;
         const d=Math.hypot(dx,dy);
-        if (d>24 || (best && d>=best.d)) continue;
-        const combined=bounds([...members,...group(b)]);
+        if (d>32 || (best && d>=best.d)) continue;
         const moved=bounds(members,dx,dy);
         const other=bounds(group(b));
-        if (Math.min(moved.left,other.left)<PAD-1 || Math.min(moved.top,other.top)<PAD-1 ||
-            Math.max(moved.right,other.right)>boardW-PAD+1 || Math.max(moved.bottom,other.bottom)>boardH-PAD+1) continue;
+        // If the joined shape fits, allow the snap even near a boundary.
+        // After joining, translate the whole group back inside the board.
+        const unionWidth=Math.max(moved.right,other.right)-Math.min(moved.left,other.left);
+        const unionHeight=Math.max(moved.bottom,other.bottom)-Math.min(moved.top,other.top);
+        if (unionWidth>boardW-2*PAD || unionHeight>boardH-2*PAD) continue;
         best={b,dx,dy,d};
       }
       if(!best) break;
       move(members,best.dx,best.dy,false);
       const otherGroup=best.b.group;
       pieces.filter(q=>q.group===otherGroup).forEach(q=>q.group=p.group);
+      move(group(p),0,0);
       group(p).forEach(q=>q.el.classList.remove('loose'));
       changed=true;
     }
@@ -135,11 +138,11 @@
     drag=null;board.replaceChildren();pieces=[];
     const mobile=board.clientWidth<700;
     layoutMode=mobile;
-    boardW=mobile?420:1080;boardH=mobile?495:312;
+    boardW=mobile?420:1080;boardH=mobile?620:490;
     board.setAttribute('viewBox','0 0 '+boardW+' '+boardH);
     const positions=mobile
       ? [[29,32],[153,59],[280,27],[31,192],[155,165],[281,192],[29,349],[154,371],[280,338]]
-      : [[49,34],[251,22],[461,41],[678,24],[889,40],[119,178],[362,169],[608,185],[858,170]];
+      : [[49,49],[251,32],[461,57],[678,38],[889,55],[119,233],[362,211],[608,245],[858,218]];
     const tilts=[-7,5,-4,8,-5,6,-8,5,-6];
     // Scatter in a non-solved order without obscuring any label.
     const order=[4,0,7,2,6,3,8,1,5];
