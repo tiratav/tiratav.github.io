@@ -16,31 +16,50 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>To Hold and Be Held | Tirata Vittayaareekul</title>
     <link rel="stylesheet" href="../style.css">
+  <style>
+  .held-page { background: #faf9f7; color: #302e2e; }
+  .held-page .subtitle,.held-page figcaption,.held-page footer { color: #77736f; }
+  .held-page .heading { margin: 36px 0 26px; }
+  .held-page .heading .subtitle { font-size: 17px; margin-top: 10px; }
+  .held-page .hero { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: 46px; align-items: start; }
+  .held-page .hero img,.held-page .hero video,.held-page .detail img { display: block; width: 100%; height: auto; border-radius: 5px; }
+  .held-page .portrait { aspect-ratio: 2/3; object-fit: contain; background: #e9e7e3; }
+  .held-page .story { padding-top: 4px; }
+  .held-page .motion { margin-top: 24px; }
+  .held-page .motion video { aspect-ratio: 910/512; object-fit: contain; background: #e7e5e0; }
+  .held-page .structure { border-top: 1px solid #dedbd6; margin-top: 42px; padding-top: 26px; }
+  .held-page .detail { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, .8fr); align-items: start; gap: 30px; margin-top: 24px; }
+  .held-page .diagram { background: transparent; display: grid; place-items: center; aspect-ratio: 1.5; }
+  .held-page .diagram svg { display: block; width: 100%; height: auto; }
+  .held-page .project-nav { margin-top: 45px; border-color: #dedbd6; }
+  @media(max-width:700px) {
+    .held-page .hero,.held-page .detail { grid-template-columns: 1fr; gap: 22px; }
+    .held-page .hero .portrait { max-height: 65vh; width: auto; max-width: 100%; margin-inline: auto; }
+    .held-page .heading { margin: 20px 0 22px; }
+  }
+</style>
   </head>
-  <body>
+  <body class="held-page">
     <header><a class="name" href="../index.html">Tirata Vittayaareekul</a>
       <nav aria-label="Main navigation"><a href="../index.html" aria-current="page">Work</a><a href="../about.html">About</a><a href="../cv.html">CV</a>
       </nav>
     </header>
     <main>
-      <div class="project-head">
-        <h1>To Hold and Be Held</h1>
-        <p class="subtitle">Glass / Art</p>
-      </div>
-      <div class="placeholder wide">Hero image</div>
-      <section class="section reading">
-        <h2>Overview</h2>
-        <p class="draft">[Add project content]</p>
-      </section>
-      <section class="section">
-        <h2>Gallery</h2>
-        <div class="grid">
-          <div class="placeholder">Image</div>
-          <div class="placeholder">Image</div>
-        </div>
-      </section>
-      <div class="project-nav"><a href="../index.html">All Projects</a>
-      </div>
+<div class="heading"><h1>To Hold and Be Held</h1><p class="subtitle">Kinetic Sculpture / Glass · Spring 2025</p></div>
+<div class="hero"><figure><img class="portrait" src="../assets/images/to-hold-and-be-held/assembled.webp" alt="Assembled transparent glass sculpture with nested hearts"><figcaption>Assembled sculpture</figcaption></figure>
+<div class="story"><h2>Overview</h2><p>To Hold and Be Held depicts a female figure holding layers of glass hearts above her head. I imagined these hearts as different forms of love we carry throughout our lives. Each layer holds another within it while the inner hearts remain free to rotate.</p><p>I wanted to explore what it means to hold and be held while still allowing room for movement and change.</p>
+<figure class="motion"><video muted autoplay loop playsinline controls preload="metadata" aria-label="Rotating glass hearts demonstration" poster="../assets/images/to-hold-and-be-held/cover.jpg" src="../assets/images/to-hold-and-be-held/cover.mp4"></video><figcaption>Hearts in motion</figcaption></figure></div></div>
+<section class="structure"><h2>Making &amp; Structure</h2><p>The sculpture is made entirely of glass and consists of three heart-shaped frames with a solid heart at the center. The outermost frame is fixed to the figure's hands. A handmade glass pin passes through openings in the hearts, allowing the inner hearts to rotate around a shared axis. Removing the pin allows the individual pieces to be separated.</p>
+<div class="detail"><figure><img src="../assets/images/to-hold-and-be-held/disassembled.webp" alt="Disassembled glass heart frames, figure, solid heart and pin"><figcaption>Disassembled glass components</figcaption></figure><figure><div class="diagram">
+<svg viewBox="0 0 372 240" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Diagram of three heart-shaped frames and a solid heart on a common glass pin"><g fill="none" stroke-linejoin="round">
+<path d="M132 59 C90 9 28 36 31 87 C34 129 94 174 132 202 C170 174 230 129 233 87 C236 36 174 9 132 59Z" stroke="#8f879e" stroke-width="5"/>
+<path d="M132 83 C102 48 61 63 65 101 C68 130 108 161 132 180 C156 161 196 130 199 101 C203 63 162 48 132 83Z" stroke="#a497a4" stroke-width="4.5"/>
+<path d="M132 106 C111 80 87 94 90 117 C92 135 116 154 132 166 C148 154 172 135 174 117 C177 94 153 80 132 106Z" stroke="#b4a6a4" stroke-width="4"/>
+<path d="M132 127 C120 112 106 120 109 132 C111 143 124 152 132 159 C140 152 153 143 155 132 C158 120 144 112 132 127Z" fill="#9e828b" stroke="#9e828b" stroke-width="2"/></g>
+<path d="M132 42 V205" stroke="#78888b" stroke-width="2" stroke-dasharray="4 3"/><ellipse cx="132" cy="42" rx="8" ry="3.5" fill="#78888b"/>
+<g font-family="Arial,sans-serif" font-size="11" fill="#4b4947" stroke="#898581" stroke-width=".7"><path d="M141 42H235" fill="none"/><text x="240" y="45" stroke="none">Glass pin</text><path d="M233 87H247" fill="none"/><text x="252" y="91" stroke="none">Fixed frame</text><path d="M183 125L229 121H247" fill="none"/><text x="252" y="125" stroke="none">Rotating frames</text><path d="M145 139L229 169H247" fill="none"/><text x="252" y="173" stroke="none">Solid heart</text></g>
+</svg></div><figcaption>Nested heart structure (schematic)</figcaption></figure></div></section>
+<div class="project-nav"><a href="../index.html">← All Projects</a><a href="2d-figures.html">Next Project →</a></div>
     </main>
     <footer>© 2026 Tirata Vittayaareekul</footer>
   </body>
