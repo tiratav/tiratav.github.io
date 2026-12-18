@@ -16,31 +16,59 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>魑魅魍魉 | Tirata Vittayaareekul</title>
     <link rel="stylesheet" href="../style.css">
+    <style>
+body.spirit-fashion{background:#f2e9ed;color:#36283d}
+.spirit-fashion main{max-width:1120px;margin:auto;padding-top:30px;padding-bottom:64px}
+.spirit-fashion .project-head{text-align:center;padding:20px 0 28px}
+.spirit-fashion h1{font-family:"Kaiti SC",KaiTi,"STKaiti","Noto Serif CJK SC",Georgia,serif;font-size:clamp(3rem,8vw,5.8rem);letter-spacing:.13em;line-height:1.1;color:#4b3652;margin:0 0 14px}
+.spirit-fashion .subtitle{color:#68536b}
+.spirit-fashion .fashion-hero,.spirit-fashion .editorial-row,.spirit-fashion .show-row{display:grid;gap:14px;align-items:center}
+.spirit-fashion .fashion-hero{grid-template-columns:1fr 1fr;max-width:880px;margin:0 auto}
+.spirit-fashion figure{margin:0;min-width:0}
+.spirit-fashion img{display:block;width:100%;height:auto}
+.spirit-fashion .fashion-hero img{aspect-ratio:2/3;object-fit:cover}
+.spirit-fashion .intro{max-width:660px;margin:34px auto 48px;text-align:center;font-size:1.05rem;line-height:1.7}
+.spirit-fashion .editorial-row{grid-template-columns:1fr 1fr;gap:22px;margin:0 auto 52px;max-width:1020px}
+.spirit-fashion .editorial-row .wide-studio{align-self:center}
+.spirit-fashion .editorial-row .wide-studio img{max-width:100%}
+.spirit-fashion .editorial-row .full-studio{max-width:410px;justify-self:center}
+.spirit-fashion .showcase{background:#403248;color:#fcf5fb;padding:clamp(20px,4vw,50px);border-radius:2px;margin:0 auto 44px;max-width:1020px}
+.spirit-fashion .showcase h2{font:italic clamp(26px,4vw,38px)/1.2 Georgia,serif;margin:0 0 20px;color:inherit}
+.spirit-fashion .show-row{grid-template-columns:1fr 1.65fr;gap:22px}
+.spirit-fashion figcaption{font-size:.8rem;line-height:1.5;margin-top:8px;color:#e0cfdd}
+.spirit-fashion .project-nav{margin-top:40px}
+@media(max-width:650px){.spirit-fashion main{padding-top:12px}.spirit-fashion .fashion-hero{gap:6px}.spirit-fashion .intro{margin:24px auto 32px}.spirit-fashion .editorial-row,.spirit-fashion .show-row{grid-template-columns:1fr;gap:22px}.spirit-fashion .editorial-row .full-studio{max-width:100%}.spirit-fashion .showcase{padding:16px}.spirit-fashion h1{letter-spacing:.08em}}
+  </style>
   </head>
-  <body>
+  <body class="spirit-fashion">
     <header><a class="name" href="../index.html">Tirata Vittayaareekul</a>
       <nav aria-label="Main navigation"><a href="../index.html" aria-current="page">Work</a><a href="../about.html">About</a><a href="../cv.html">CV</a>
       </nav>
     </header>
     <main>
       <div class="project-head">
-        <h1>魑魅魍魉</h1>
-        <p class="subtitle">Fashion design</p>
+        <h1 lang="zh">魑魅魍魉</h1>
+        <p class="subtitle">Fashion design · Spring 2025</p>
       </div>
-      <div class="placeholder wide">Hero image</div>
-      <section class="section reading">
-        <h2>Overview</h2>
-        <p class="draft">[Add project content]</p>
+      <section class="fashion-hero" aria-label="Two featured looks">
+        <figure><img src="../assets/images/fashion-2025/green-detail.webp" alt="Turquoise dress with lime-green characters and flowing pink fabric"></figure>
+        <figure><img src="../assets/images/fashion-2025/lavender-detail.webp" alt="Lavender openwork dress with green characters and a draped neckline"></figure>
       </section>
-      <section class="section">
-        <h2>Gallery</h2>
-        <div class="grid">
-          <div class="placeholder">Image</div>
-          <div class="placeholder">Image</div>
+      <section class="intro">
+        <p>For my first fashion show in Spring 2025, I designed two looks for <em lang="zh">魑魅魍魉</em>. The turquoise and lavender garments bring together flowing silhouettes, textured surfaces and Chinese characters drawn across the fabric.</p>
+      </section>
+      <section class="editorial-row" aria-label="Studio photographs">
+        <figure class="full-studio"><img loading="lazy" src="../assets/images/fashion-2025/green-full.webp" alt="Full-length studio photograph of the turquoise look"></figure>
+        <figure class="wide-studio"><img loading="lazy" src="../assets/images/fashion-2025/lavender-studio.webp" alt="Reclining studio portrait showing the full lavender look"></figure>
+      </section>
+      <section class="showcase">
+        <h2>On the Runway</h2>
+        <div class="show-row">
+          <figure><img loading="lazy" src="../assets/images/fashion-2025/runway.webp" alt="Lavender dress worn on the runway"><figcaption>The lavender look on the runway.</figcaption></figure>
+          <figure><img loading="lazy" src="../assets/images/fashion-2025/cover.jpg" alt="Group studio portrait of four models wearing different designs"><figcaption>Group portrait. I designed the turquoise and lavender looks; the other two looks are by fellow designers.</figcaption></figure>
         </div>
       </section>
-      <div class="project-nav"><a href="../index.html">All Projects</a>
-      </div>
+      <div class="project-nav"><a href="../index.html">All Projects</a></div>
     </main>
     <footer>© 2026 Tirata Vittayaareekul</footer>
   </body>
