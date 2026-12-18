@@ -16,31 +16,68 @@
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>Rooted | Tirata Vittayaareekul</title>
     <link rel="stylesheet" href="../style.css">
+  <style>
+  .rooted-page { background:#252a24; color:#f2eee8; }
+  .rooted-page h1 { color:#c4d59f; }
+  .rooted-page h2 { color:#d6b9d9; }
+  .rooted-page header,.rooted-page footer { color:#e3e6d9; }
+  .rooted-page a:hover { color:#d6b9d9; background:none; }
+  .rooted-page a:focus-visible { outline-color:#c4d59f; }
+  .rooted-page .subtitle,.rooted-page figcaption,.rooted-page .muted,.rooted-page footer { color:#c3c9bb; }
+  .rooted-page .project-head { padding:36px 0 24px; }
+  .rooted-page .subtitle { font-size:17px; }
+  .rooted-intro { max-width:820px; margin:0 auto 30px; }
+  .rooted-intro h2,.rooted-details h2 { margin-bottom:12px; }
+  .rooted-runway { max-width:920px; margin:28px auto 0; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+  .rooted-runway figure,.rooted-details figure { margin:0; min-width:0; }
+  .rooted-runway img { display:block; width:100%; height:auto; border-radius:5px; }
+  .rooted-runway .front img { aspect-ratio:3/4; object-fit:cover; object-position:50% 63%; }
+  .rooted-runway .alternate img { aspect-ratio:3/2; object-fit:cover; }
+  .rooted-details { max-width:920px; margin:40px auto 0; padding-top:25px; border-top:1px solid #495146; }
+  .rooted-textures { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:15px; margin-top:20px; }
+  .rooted-textures img { width:100%; aspect-ratio:4/5; object-fit:cover; border-radius:5px; }
+  .rooted-models { max-width:920px; margin:24px auto 0; }
+  .rooted-page footer { border-color:#495146; }
+  .rooted-page .project-nav { margin-top:44px; border-color:#495146; }
+  @media(max-width:550px) {
+    .rooted-runway { gap:10px; }
+    .rooted-textures { grid-template-columns:1fr 1fr; gap:12px; }
+    .rooted-page .project-head { padding:22px 0; }
+  }
+</style>
   </head>
-  <body>
+  <body class="rooted-page">
     <header><a class="name" href="../index.html">Tirata Vittayaareekul</a>
       <nav aria-label="Main navigation"><a href="../index.html" aria-current="page">Work</a><a href="../about.html">About</a><a href="../cv.html">CV</a>
       </nav>
     </header>
     <main>
-      <div class="project-head">
-        <h1>Rooted</h1>
-        <p class="subtitle">Fashion design</p>
+    <div class="project-head">
+      <h1>Rooted</h1>
+      <p class="subtitle">Fashion &amp; Textile Design · Autumn 2026</p>
+    </div>
+    <section class="rooted-intro">
+      <h2>About the Collection</h2>
+      <p>Rooted explores indulgence through childhood memories of sweetness. Inspired by picking fresh figs and enjoying familiar childhood treats, I became interested in the longing for tastes and experiences that are difficult to revisit.</p>
+      <p>I incorporated woven elements that grow across the garments like vines, giving these memories a physical form. Through knitting, sewing, weaving, embroidery and crochet, the two looks explore the relationship between memory, desire and the body.</p>
+      <p class="muted">✧ Featured in <em>Indulgence: A Dessert and Design Showcase</em> by Eyelet Creative, October 2026.</p>
+    </section>
+    <section class="rooted-runway" aria-label="Runway photographs">
+      <figure class="front"><img src="../assets/images/rooted/pink-pose.webp" alt="Pink and lavender runway look with embroidered bodice, ruffled skirt and vine-like accessories"></figure>
+      <figure class="front"><img src="../assets/images/rooted/green-front.webp" alt="Green and lavender runway look with textured woven jacket and layered skirt"></figure>
+      <figure class="alternate"><img src="../assets/images/rooted/pink-walk.webp" loading="lazy" alt="Pink look on the runway in a second pose"></figure>
+      <figure class="alternate"><img src="../assets/images/rooted/green-back.webp" loading="lazy" alt="Back of green look showing embroidered motifs"></figure>
+    </section>
+    <section class="rooted-details">
+      <h2>Textile Details</h2>
+      <div class="rooted-textures">
+        <figure><img src="../assets/images/rooted/detail-woven.webp" loading="lazy" alt="Handwoven green textile with multicolored yarns"><figcaption>Handwoven textile</figcaption></figure>
+        <figure><img src="../assets/images/rooted/detail-embroidery.webp" loading="lazy" alt="Embroidered motifs on sheer green fabric"><figcaption>Embroidery on sheer fabric</figcaption></figure>
+        <figure><img src="../assets/images/rooted/detail-pink.webp" loading="lazy" alt="Pink woven elements integrated into garment"><figcaption>Woven elements integrated into the garment</figcaption></figure>
       </div>
-      <div class="placeholder wide">Hero image</div>
-      <section class="section reading">
-        <h2>Overview</h2>
-        <p class="draft">[Add project content]</p>
-      </section>
-      <section class="section">
-        <h2>Gallery</h2>
-        <div class="grid">
-          <div class="placeholder">Image</div>
-          <div class="placeholder">Image</div>
-        </div>
-      </section>
-      <div class="project-nav"><a href="../index.html">All Projects</a>
-      </div>
+    </section>
+    <p class="rooted-models muted">Featured models: Michelle Arjona-Reyes, Nicole Cheng.</p>
+    <div class="project-nav"><a href="../index.html">← All Projects</a><a href="ball-animation.html">Next Project →</a></div>
     </main>
     <footer>© 2026 Tirata Vittayaareekul</footer>
   </body>
