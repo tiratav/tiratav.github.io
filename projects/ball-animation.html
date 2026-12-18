@@ -14,34 +14,42 @@
     </script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
-    <title>Ball Animation | Tirata Vittayaareekul</title>
+    <title>When We Played | Tirata Vittayaareekul</title>
     <link rel="stylesheet" href="../style.css">
+  <style>
+body.ball-film{background:var(--page,#F5F1FA)}
+.ball-film main{max-width:1000px;padding-top:28px;padding-bottom:52px}
+.ball-film .project-head{padding:20px 0 24px;text-align:center}
+.ball-film .project-head h1{font:italic clamp(40px,6vw,66px)/1.1 Georgia,serif;letter-spacing:-.04em}
+.ball-film .film-hero{display:block;width:100%;max-width:900px;height:auto;max-height:70vh;object-fit:contain;margin:0 auto;background:#302b3b;border-radius:8px}
+.ball-film .film-copy{max-width:720px;margin:35px auto 0}
+.ball-film .film-copy h2{margin-bottom:12px}
+.ball-film .project-nav{margin-top:50px}
+@media(max-width:650px){.ball-film main{padding-top:12px}.ball-film .film-copy{margin-top:25px}}
+</style>
   </head>
-  <body>
+  <body class="ball-film">
     <header><a class="name" href="../index.html">Tirata Vittayaareekul</a>
       <nav aria-label="Main navigation"><a href="../index.html" aria-current="page">Work</a><a href="../about.html">About</a><a href="../cv.html">CV</a>
       </nav>
     </header>
     <main>
-      <div class="project-head">
-        <h1>Ball Animation</h1>
-        <p class="subtitle">Animation</p>
-      </div>
-      <div class="placeholder wide">Hero image</div>
-      <section class="section reading">
-        <h2>Overview</h2>
-        <p class="draft">[Add project content]</p>
-      </section>
-      <section class="section">
-        <h2>Gallery</h2>
-        <div class="grid">
-          <div class="placeholder">Image</div>
-          <div class="placeholder">Image</div>
-        </div>
-      </section>
-      <div class="project-nav"><a href="../index.html">All Projects</a>
-      </div>
-    </main>
+  <div class="project-head">
+    <h1>When We Played</h1>
+    <p class="subtitle">3D Animation · Summer 2025</p>
+  </div>
+  <video class="film-hero" controls playsinline preload="metadata" poster="../assets/images/ball-animation/cover.jpg" aria-label="When We Played animated short film">
+    <source src="../assets/images/ball-animation/cover.mp4" type="video/mp4">
+    Your browser does not support video playback.
+  </video>
+  <section class="film-copy">
+    <h2>About the Film</h2>
+    <p><em>When We Played</em> is a short animated film about two little balls who meet in a sandbox. A shy purple ball is curious about the world beyond the sandbox but is afraid to leave. When a playful green ball arrives, they begin bouncing together and gradually pick up each other's movements. After Green leaves at sunset, Purple finds the courage to explore beyond the sandbox on her own.</p>
+    <p>This was my first complete animation and my first time working with Maya. I made it during a summer when I was struggling with goodbyes. Through this simple story, I wanted to remind myself that even when people part ways, the moments they share can stay with them and change the way they move through the world.</p>
+    <p class="muted">Story, modeling and animation · Autodesk Maya</p>
+  </section>
+  <div class="project-nav"><a href="../index.html">All Projects</a></div>
+</main>
     <footer>© 2026 Tirata Vittayaareekul</footer>
   </body>
 </html>
